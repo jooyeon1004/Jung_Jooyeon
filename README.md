@@ -10,7 +10,7 @@
 
 ## 📡 About Me
 
-안녕하세요, 네트워크·인프라 엔지니어를 꿈꾸는 정보통신공학과 학생 **주연**입니다.
+안녕하세요, 네트워크·인프라 엔지니어를 꿈꾸는 정보통신공학과 학생 **정주연**입니다.
 
 단파 라디오에서 낯선 방송을 잡으면 주파수와 시간을 단서로 송신소를 찾아봅니다.  
 가상 네트워크를 실습할 때도 비슷한 재미를 느껴요. 응답이 돌아오지 않으면 패킷이 어디까지 갔는지 한 구간씩 좁혀 봅니다.
@@ -26,13 +26,10 @@
 
 ### 다른 프로젝트
 
-[ImDrunk · C 프로젝트 저장소 ↗](https://github.com/jooyeon1004/ImDrunk)
-
 ## 📚 Engineering Blog
 
-- [서버 가상화 · Nested ESXi를 구축하며 그린 네트워크 구성도](https://jooyeonlog.tistory.com/41)
-- [문제 해결 · Ping이 닿지 않을 때 확인한 설정들](https://jooyeonlog.tistory.com/43)
-- [리눅스 · PF_PACKET 소켓으로 패킷을 캡처하고 헤더를 읽는 원리](https://jooyeonlog.tistory.com/45)
+- [서버 가상화 실습](https://jooyeonlog.tistory.com/31)
+
 
 ## 🛠️ Tech Stack
 
