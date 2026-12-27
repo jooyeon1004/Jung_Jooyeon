@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-labelledby="title">
+<title id="title">Hi, I'm Jooyeon! I build virtual networks. I listen to shortwave radio.</title>
+<style>
+text {font-family: 'DejaVu Sans Mono','Courier New',monospace;font-weight:600;font-size:26px}
+.screen {fill:#121c47}
+.line {opacity:0}
+.first {opacity:1}
+@keyframes show {0%,33.32%{opacity:1}33.34%,100%{opacity:0}}
+@keyframes blink {0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes type0 {0% {transform:translateX(0);animation-timing-function:steps(16,end)} 16%,29% {transform:translateX(256px)} 29% {animation-timing-function:steps(16,end)} 33.3%,100% {transform:translateX(0)}}
+@keyframes type1 {0% {transform:translateX(0);animation-timing-function:steps(25,end)} 16%,29% {transform:translateX(400px)} 29% {animation-timing-function:steps(25,end)} 33.3%,100% {transform:translateX(0)}}
+@keyframes type2 {0% {transform:translateX(0);animation-timing-function:steps(28,end)} 16%,29% {transform:translateX(448px)} 29% {animation-timing-function:steps(28,end)} 33.3%,100% {transform:translateX(0)}}
+@media (prefers-reduced-motion:no-preference){
+.line {opacity:0;animation: show 15s infinite step-end}
+.caret {animation:blink 1s infinite step-end}
+#message0 {animation-delay:0s} #mask0 {animation:type0 15s 0s infinite linear}
+#message1 {animation-delay:5s} #mask1 {animation:type1 15s 5s infinite linear}
+#message2 {animation-delay:10s} #mask2 {animation:type2 15s 10s infinite linear}
+}
+</style>
+<rect class="screen" width="1000" height="76" rx="9"/>
+<g><circle cx="32" cy="38" r="7" fill="#ffb5d9"/><circle cx="56" cy="38" r="7" fill="#bea8ff"/><circle cx="80" cy="38" r="7" fill="#87dbff"/></g>
+<text x="132" y="47" fill="#a3e0ff" textLength="240" lengthAdjust="spacingAndGlyphs">jooyeon@lab ~ $</text>
+<g class="line first" id="message0"><text x="394" y="47" fill="#f2efff" textLength="256" lengthAdjust="spacingAndGlyphs">Hi, I'm Jooyeon!</text><g id="mask0" transform="translate(256 0)"><rect class="screen" x="394" y="12" width="516" height="50"/><rect class="caret" x="395" y="23" width="12" height="30" fill="#ffb4d8"/></g></g>
+<g class="line" id="message1"><text x="394" y="47" fill="#f2efff" textLength="400" lengthAdjust="spacingAndGlyphs">I build virtual networks.</text><g id="mask1" transform="translate(400 0)"><rect class="screen" x="394" y="12" width="516" height="50"/><rect class="caret" x="395" y="23" width="12" height="30" fill="#ffb4d8"/></g></g>
+<g class="line" id="message2"><text x="394" y="47" fill="#f2efff" textLength="448" lengthAdjust="spacingAndGlyphs">I listen to shortwave radio.</text><g id="mask2" transform="translate(448 0)"><rect class="screen" x="394" y="12" width="516" height="50"/><rect class="caret" x="395" y="23" width="12" height="30" fill="#ffb4d8"/></g></g>
+</svg>
